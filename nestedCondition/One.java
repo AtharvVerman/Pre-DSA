@@ -4,6 +4,13 @@ public class One {
     public static void check(int a, int b, int c){
         if(b+c>a ||b+a>c||a+c>b){
             System.out.println("The given triangle is valid triangle.");
+            if(a==b && b==c){
+                System.out.println("It is an Equilateral Triangle.");
+            }else if(a==b || b==c || a==c){
+                System.out.println("It is an Isosceles Triangle.");
+            }else{
+                System.out.println("It is a Scalene Triangle.");
+            }
         }else{
             System.out.println("It is not a valid triangle.");
         }
