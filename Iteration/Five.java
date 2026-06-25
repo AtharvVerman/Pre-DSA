@@ -1,4 +1,4 @@
-package Logic.Tricky.Iteration;
+package Logic.Iteration;
 import java.util.*;
 
 public class Five {

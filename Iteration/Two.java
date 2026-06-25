@@ -1,4 +1,4 @@
-package Logic.Tricky.Iteration;
+package Logic.Iteration;
 
 public class Two {
     public static void printEven(){
