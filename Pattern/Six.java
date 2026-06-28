@@ -20,5 +20,6 @@ public class Six {
             System.out.println();
 
         }
+        sc.close();
     }    
 }
