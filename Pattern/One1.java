@@ -13,5 +13,6 @@ public class One1 {
             }
             System.out.println();
         }
+        sc.close();
     }
 }
