@@ -1,0 +1,21 @@
+package Logic.Pattern;
+import java.util.*;
+
+public class One4 {
+    public static void main(String args[]){
+        Scanner sc= new Scanner(System.in);
+        int num= 1;
+        System.out.print("Enter the number of rows: ");
+        int row= sc.nextInt();
+
+        for(int i= 1; i<=row; i++){
+            for(int j= 1; j<=i; j++){
+                System.out.print((num%10)+" ");
+                num++;
+            }
+            System.out.println();
+
+        }
+        sc.close();
+    }
+}

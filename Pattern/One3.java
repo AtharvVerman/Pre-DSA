@@ -1,4 +1,4 @@
-package portfolio;
+package Logic.Pattern;
 import java.util.*;
 public class One3 {
     public static void main(String[] args) {
