@@ -18,5 +18,6 @@ public class Two3 {
             }
             System.out.println();
         }
+        sc.close();
     }
 }
